@@ -1,0 +1,16 @@
+label: balanced
+
+k_dense: 14
+r_roi: 0.22
+q_jpeg: 72
+tau_1: 0.36
+tau_2: 0.62
+
+decision_weights:
+  w_B: 0.45
+  w_C: 0.35
+  w_R: 0.20
+
+paper_reference:
+  miou: 0.826
+  median_e2e_ms: 72.0

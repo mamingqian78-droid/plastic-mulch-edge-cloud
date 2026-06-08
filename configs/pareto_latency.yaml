@@ -1,0 +1,16 @@
+label: latency-priority
+
+k_dense: 24
+r_roi: 0.09
+q_jpeg: 56
+tau_1: 0.48
+tau_2: 0.74
+
+decision_weights:
+  w_B: 0.45
+  w_C: 0.35
+  w_R: 0.20
+
+paper_reference:
+  miou: 0.794
+  median_e2e_ms: 38.0
